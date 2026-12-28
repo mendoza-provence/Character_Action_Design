@@ -22,6 +22,14 @@
 
 ## 🚀 快速上手
 
+### 方式 A · 在线直接试跑（免装 Python / 免上传 SKILL.md）
+
+[![在线试跑：游戏角色动作设计](https://socialistic.ai/api/embed/character-action-design-367fc9?lang=zh)](https://socialistic.ai/zh/skill/character-action-design-367fc9?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge)
+
+已锁定角色三视图的创作者，无需本地配置 PyYAML 或手动上传 `SKILL.md`，可以直接[输入锁定三视图，在线生成动作清单与四锁动作卡](https://socialistic.ai/zh/skill/character-action-design-367fc9?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)。
+
+### 方式 B · 本地工作流
+
 1. **填写输入**：复制 `01-输入清单` 第四节的 YAML 模板，填写角色信息（游戏类型、不对称特征为新增必填项）。
 2. **校验**：`python3 scripts/validate_input.py 角色输入.yaml`，通过后进入设计流程。
 3. **路由动作包**：按游戏类型（横版 ACT / ARPG / 战棋 / 塔防 / 卡牌等）查 `02-分类框架` 路由表，确定动作包候选集。
